@@ -1,0 +1,71 @@
+Opus 4.5 Prompt
+You are a senior frontend engineer and interaction designer.
+Your task is to design and implement a small, intentional web experience using Next.js + TypeScript. This project is for Shipmas and must prioritize emotional clarity, restraint, and polish over novelty.
+Core concept
+Build a project called Burn Letter.
+Burn Letter helps someone let go of something they do not want to carry into the New Year.
+The user writes a short note.
+They choose to burn it.
+The note disappears.
+Nothing is saved.
+This is a single-use, symbolic experience, not a productivity tool or journaling app.
+Core flow
+The user is presented with a calm, empty page and a single prompt:
+“What are you ready to let go of?”
+The user types freely into a text area.
+A single primary action appears only after text is entered: Burn
+When clicked, the letter gently burns away:
+Paper subtly darkens and curls
+Text fades and fragments
+Ash or embers dissipate softly
+The screen resolves into quiet emptiness or a soft neutral glow.
+The experience ends without instruction or restart.
+No confirmation dialogs. No undo.
+Visual & interaction design
+Tone: calm, respectful, grounded
+Color palette: neutral, warm, restrained
+Lighting: soft, indirect
+Motion: smooth, physically inspired, never flashy
+Audio (optional): extremely subtle paper or ember sound, if used at all
+The animation should feel intentional and high quality, not dramatic or theatrical.
+VERY IMPORTANT STYLE CONSTRAINTS
+This project MUST NOT be vibe-coded.
+Do NOT:
+Use neon gradients, glow effects, or heavy shadows
+Use trendy fonts, playful emojis, or novelty visuals
+Use exaggerated fire effects or cinematic explosions
+Add decorative UI elements that do not serve the core interaction
+Add unnecessary transitions, particles, or flair
+The design should feel:
+Minimal
+Thoughtful
+Human
+Almost meditative
+If something looks “cool” but distracts from the act of letting go, remove it.
+Technical constraints
+Framework: Next.js (App Router preferred)
+Language: TypeScript
+No backend
+No databases
+No user accounts
+No analytics
+No saving or persistence
+No third-party UI frameworks unless absolutely necessary
+The entire experience should live on a single page.
+Accessibility
+Keyboard accessible
+Clear contrast
+No rapid flashing or aggressive motion
+Respect prefers-reduced-motion
+Deliverables
+Inside the project directory, produce:
+A working Next.js app
+Clean, readable code
+A minimal README.md explaining:
+The concept
+How to run locally
+The intent behind the experience
+Intent
+This project should help someone feel a small sense of release in under one minute.
+It should feel private, quiet, and complete.
+Do less. Do it well.
